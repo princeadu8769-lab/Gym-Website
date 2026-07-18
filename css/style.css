@@ -1,0 +1,307 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+}
+
+header{
+    background:#111;
+    color:white;
+    padding:20px;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+}
+
+nav ul li{
+    margin-left:20px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+nav ul li a:hover{
+    color:red;
+}
+
+.hero{
+    display:flex;
+    justify-content:space-around;
+    align-items:center;
+    padding:60px;
+}
+
+.hero-text{
+    width:45%;
+}
+
+.hero-text h1{
+    font-size:48px;
+    margin-bottom:20px;
+}
+
+.hero-text p{
+    margin-bottom:20px;
+    font-size:18px;
+}
+
+.btn{
+    background:red;
+    color:white;
+    padding:12px 25px;
+    text-decoration:none;
+    border-radius:5px;
+}
+
+.btn:hover{
+    background:black;
+}
+
+.hero-image img{
+    width:500px;
+    border-radius:10px;
+}
+
+.services{
+    padding:60px;
+    text-align:center;
+}
+
+.service-container{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    margin-top:30px;
+}
+
+.card{
+    background:white;
+    width:250px;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,.2);
+}
+
+footer{
+    background:#111;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
+
+/* ABOUT PAGE */
+
+.about{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:50px;
+    padding:60px;
+    background:white;
+}
+
+.about-image img{
+    width:500px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+
+.about-text{
+    width:45%;
+}
+
+.about-text h1{
+    font-size:40px;
+    margin-bottom:20px;
+}
+
+.about-text h2{
+    margin-top:20px;
+    color:red;
+}
+
+.about-text p{
+    margin:15px 0;
+    line-height:1.8;
+}
+
+.about-text ul{
+    margin-top:20px;
+    padding-left:20px;
+}
+
+.about-text li{
+    margin-bottom:10px;
+}
+
+.stats{
+    padding:60px;
+    text-align:center;
+    background:#f4f4f4;
+}
+
+.stats h2{
+    margin-bottom:40px;
+}
+
+.stat-container{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+}
+
+.stat-card{
+    background:white;
+    width:220px;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,.2);
+}
+
+.stat-card h1{
+    color:red;
+    font-size:45px;
+}
+
+.stat-card p{
+    margin-top:10px;
+    font-weight:bold;
+}
+
+.active{
+    color:red;
+}
+
+/* CLASSES PAGE */
+
+.classes{
+    padding:60px;
+    text-align:center;
+    background:#f4f4f4;
+}
+
+.classes h1{
+    font-size:40px;
+    margin-bottom:15px;
+}
+
+.classes p{
+    margin-bottom:40px;
+}
+
+.class-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+}
+
+.class-card{
+    background:white;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0 0 10px rgba(0,0,0,.2);
+    transition:0.3s;
+}
+
+.class-card:hover{
+    transform:translateY(-10px);
+}
+
+.class-card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.class-card h2{
+    color:red;
+    margin:20px 0 10px;
+}
+
+.class-card p{
+    padding:0 20px 20px;
+}
+
+/* CONTACT PAGE */
+
+.contact{
+    padding:60px;
+    background:#f4f4f4;
+    text-align:center;
+}
+
+.contact h1{
+    font-size:40px;
+    margin-bottom:10px;
+}
+
+.contact p{
+    margin-bottom:30px;
+}
+
+.contact-container{
+    display:flex;
+    justify-content:space-between;
+    gap:40px;
+    flex-wrap:wrap;
+}
+
+.contact-form{
+    flex:1;
+    min-width:300px;
+}
+
+.contact-form form{
+    display:flex;
+    flex-direction:column;
+}
+
+.contact-form input,
+.contact-form textarea{
+    padding:15px;
+    margin-bottom:20px;
+    border:1px solid #ccc;
+    border-radius:5px;
+    font-size:16px;
+}
+
+.contact-form button{
+    border:none;
+    cursor:pointer;
+}
+
+.contact-info{
+    flex:1;
+    min-width:300px;
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,.2);
+}
+
+.contact-info h2,
+.contact-info h3{
+    color:red;
+    margin-bottom:15px;
+}
+
+.map{
+    margin-top:40px;
+}
